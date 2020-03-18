@@ -1,20 +1,17 @@
 Welcome to the covid-FAH-CPU wiki! This wiki is intended to well coordinate cooperation on this HUGE project!
 
-
-==== Voelz Lab COVID-19 projects ====
-
 {| class="wikitable"
+|+ Caption: ==== Voelz Lab COVID-19 projects ====
 |-
-|'''Project (SMILES)'''
-|'''ID'''
-|'''Description'''
-|'''Server'''
-|'''owner'''
-|'''status'''
+! header1
+! header2
+! header3
 |-
-|- style="background-color: black; color: white" 
-
+| row1cell1
+| row1cell2
+| row1cell3
 |-
-| Test || [http://fah-web.stanford.edu/cgi-bin/fahproject.overusingIPswillbebanned?p=NUMBER] || Test||vavN || SOmeone ||Testing
-|-
+| row2cell1
+| row2cell2
+| row2cell3
 |}
