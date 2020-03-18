@@ -9,8 +9,9 @@ To set up FEP simulations, see [xxxx](xxxx)
 
 ## Project Management
 
+
 | Project (SMILES)        | ID     | Description  | Server  | Owner     | Status  | 
-| ----------------------- |:------:|:------------:|: ------ | --------- | ------- |
+| ----------------------- |:------:|:------------:|:------- | --------- | ------- |
 | test                    |  test  | test         |  test   | someone   | test    |
 
 
